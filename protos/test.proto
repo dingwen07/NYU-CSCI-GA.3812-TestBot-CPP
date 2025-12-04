@@ -1,0 +1,104 @@
+syntax = "proto3";
+
+message OrderBody {
+   string symb = 1;
+   float price = 2;
+   float origQty = 3;
+   int32 orderNo = 4;
+   string status = 5;
+   float remainingQty = 6;
+   string action = 7;
+   string side = 8;
+   int32 FOK = 9;
+   int32 AON = 10;
+   string strategy = 11;
+   string senderID = 12;
+}
+
+message Trade {
+   int32 tradeNo = 1;
+   int32 orderNo = 2;
+   float tradeQty = 3;
+}
+
+message TradeOrder {
+   float buyOrderNo = 1;
+   float sellOrderNo = 2;
+   float tradeNo = 3;
+   float tradePrice = 4;
+   float tradeSize = 5;
+   string symbol = 6;
+}
+
+message co {
+   string strategy = 1;
+   int32 internalID =2;
+   string symb = 3;   
+}
+message aM {
+   string strategy = 1;
+   int32 internalOrderNo = 2;
+   string symb = 3;
+   int32 orderNo = 4;
+   string action = 5;
+}
+
+message aM2 {
+   string symb = 1;
+   int32 orderNo = 2;
+   string action = 3;
+   float price = 4;
+   float remainingQty = 5;
+   int32 AON = 6;
+   int32 FOK = 7;
+   string Side = 8; 
+}
+
+message TOB{  
+   float L1BidPrice = 1;                                                              
+   float L1AskPrice = 2;       
+   float L1BidSize = 3;       
+   float L1AskSize = 4;         
+}
+
+message L1Data{
+   string symb = 1;
+   float L1AskPrice = 2;
+   float L1AskSize = 3;
+   float L1BidSize = 4;
+   float L1BidPrice = 5;
+   float LastPrice = 6;
+   float LastSize = 7;
+}
+message L2Data{
+   string symb = 1;                                
+   float L1BidPrice = 2;    
+   float L1AskPrice = 3;  
+   float L1BidSize = 4;     
+   float L1AskSize = 5;
+   float L2BidPrice = 6;    
+   float L2AskPrice = 7;    
+   float L2BidSize = 8;
+   float L2AskSize = 9;
+   float L3BidPrice = 10;          
+   float L3AskPrice = 11;   
+   float L3BidSize = 12;    
+   float L3AskSize = 13;
+   float L4BidPrice = 14;    
+   float L4AskPrice = 15;    
+   float L4BidSize = 16;  
+   float L4AskSize = 17;
+   float L5BidPrice = 18;     
+   float L5AskPrice = 19;  
+   float L5BidSize = 20;   
+   float L5AskSize = 21;          
+}
+
+message Clearing {
+   string symb = 1;
+   float TimeDelay = 2;
+   int64 InventoryLimit = 3;
+   int32 OrdersOutStandingLimit = 4;
+   int32 OrdersSendLimit = 5;
+   bool ShutDown = 6;
+}
